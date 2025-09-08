@@ -35,7 +35,7 @@ int main(void)
     GPIO_PORTF_DATA_R = 0x0;             // LED OFF
 
     //SETUP SYSTICK
-    STRELOAD = 33554432;
+    STRELOAD = 8388500;
     STCTRL |= CLOCK_SEL;
 
     int x;
