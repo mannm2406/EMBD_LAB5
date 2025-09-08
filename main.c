@@ -35,7 +35,7 @@ int main(void)
     GPIO_PORTF_DATA_R = 0x0;             // LED OFF
 
     //SETUP SYSTICK
-    STRELOAD = 16777000;
+    STRELOAD = 33554432;
     STCTRL |= CLOCK_SEL;
 
     int x;
@@ -59,7 +59,6 @@ int main(void)
         //disable timer
         STCTRL &= ~ENABLE;
         STCURRENT = 0x0;
-//        STRELOAD = 3636363;
     }
 
 
